@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>جمعية ظل الشجرة</title>
+<meta name="description" content="نغرس الأشجار في أحياء المدينة ونسقيها حتى تكبر">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lalezar&family=Markazi+Text:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* Change the colours and the two fonts here. */
+:root{--ground:#f7c948;--leaf:#1f5b3a;--ink:#17261c;--paper:#fffaf0;--title:"Lalezar",sans-serif;--text:"Markazi Text",serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth;font-synthesis:none}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 1.45rem/1.6 var(--text)}
+a{color:inherit}svg{display:block}h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--title);font-weight:400;line-height:1.2;text-wrap:balance}p{text-wrap:pretty}
+.wrap{width:min(100% - 40px,1080px);margin-inline:auto}
+.skip{position:absolute;inset-inline-start:20px;top:-80px;background:var(--ink);color:#fff;padding:8px 16px}.skip:focus{top:12px;z-index:3}
+:focus-visible{outline:4px solid var(--ink);outline-offset:3px}
+.top{background:var(--ground);position:relative;overflow:hidden}
+.top header{display:flex;justify-content:space-between;align-items:center;gap:20px;padding-block:20px;position:relative;z-index:1}.top header a{text-decoration:none;padding-block:6px}.name{font-family:var(--title);font-size:1.7rem}
+.hero{padding-block:clamp(20px,5vw,60px) clamp(220px,34vw,360px);position:relative;z-index:1}
+.hero h1{font-size:clamp(3.3rem,10.5vw,8rem);line-height:1.02;color:var(--leaf);max-width:9ch}.hero p{max-width:30ch;margin:18px 0 26px;font-size:1.65rem;line-height:1.45}
+.button{display:inline-block;background:var(--leaf);color:var(--paper);font-family:var(--title);font-size:1.45rem;text-decoration:none;padding:10px 30px 12px;border-radius:40px 6px 40px 40px}.button:hover{background:var(--ink)}
+.trees{position:absolute;inset-inline:0;bottom:0;width:100%;height:clamp(230px,44vw,560px)}
+.season{display:grid;grid-template-columns:1.2fr 1fr;gap:clamp(28px,6vw,84px);padding-block:clamp(56px,9vw,110px);align-items:start}.season h2,.help h2{font-size:clamp(2.2rem,5vw,3.6rem);color:var(--leaf)}.season p{margin-top:14px}
+dl{margin:0;display:grid;gap:22px}dt{font-family:var(--title);font-size:1.6rem}dd{margin:0}
+.help{background:var(--leaf);color:var(--paper);padding-block:clamp(56px,8vw,100px)}.help h2{color:var(--ground)}
+.help ul{list-style:none;margin:30px 0 0;padding:0}.help li{display:flex;flex-wrap:wrap;gap:4px 24px;align-items:baseline;padding-block:18px;border-top:2px solid #ffffff2e}.help h3{font-size:1.75rem;flex:1 1 240px}.help p{flex:2 1 340px}.help li a{font-weight:600;text-underline-offset:6px;padding-block:6px}
+.when{padding-block:clamp(56px,8vw,100px);text-align:center}.when h2{font-size:clamp(2rem,5.4vw,4rem);color:var(--leaf)}.when p{max-width:40ch;margin:14px auto 26px}
+footer{padding-block:20px 30px;text-align:center;font-size:1.2rem}
+@media(max-width:720px){.season{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">انتقل إلى المحتوى</a>
+<div class="top">
+  <header class="wrap"><a class="name" href="#main">ظل الشجرة</a><a href="#help">كيف أساعد؟</a></header>
+  <section class="wrap hero" id="main">
+    <h1>شجرة أمام كل باب</h1>
+    <p>نغرس الأشجار في أحياء المدينة، ونسقيها مع الجيران حتى تكبر.</p>
+    <a class="button" href="#help">اغرس معنا</a>
+  </section>
+  <!-- Flat street drawing: houses, trees, ground. -->
+  <svg class="trees" viewBox="0 0 1200 460" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <g fill="#e9a92f"><path d="M0 250h170v210H0zM200 180h150v280H200zM380 270h210v190H380zM640 210h140v250H640zM820 280h190v180H820zM1040 190h160v270h-160z"/></g>
+    <g fill="#f7c948"><path d="M40 300h34v48H40zM105 300h34v48h-34zM232 230h32v52h-32zM292 230h32v52h-32zM232 320h32v52h-32zM292 320h32v52h-32zM430 320h36v46h-36zM510 320h36v46h-36zM672 260h30v50h-30zM722 260h30v50h-30zM870 325h36v44h-36zM940 325h36v44h-36zM1080 240h32v50h-32zM1135 240h32v50h-32z"/></g>
+    <g fill="#17261c"><path d="M178 330h12v110h-12zM604 300h16v140h-16zM796 340h11v100h-11zM1020 310h14v130h-14zM364 370h8v70h-8z"/></g>
+    <g fill="#1f5b3a"><circle cx="184" cy="300" r="62"/><circle cx="150" cy="332" r="38"/><circle cx="612" cy="240" r="84"/><circle cx="560" cy="286" r="50"/><circle cx="668" cy="284" r="46"/><circle cx="801" cy="318" r="48"/><circle cx="1027" cy="278" r="70"/><circle cx="1076" cy="316" r="40"/><circle cx="368" cy="352" r="32"/></g>
+    <path d="M0 432h1200v28H0z" fill="#fffaf0"/>
+  </svg>
+</div>
+<main>
+  <section class="wrap season">
+    <div><h2>الغرس أسهل من السقي</h2><p>كثير من الأشجار تموت في صيفها الأول لأن أحدًا لم يسقها. لذلك لا نغرس شجرة إلا إذا تعهّد بها بيت قريب منها، ونبقى معه طوال السنة الأولى.</p></div>
+    <dl><div><dt>الخريف والشتاء</dt><dd>نختار الأماكن مع سكان الحي ثم نغرس.</dd></div><div><dt>الربيع</dt><dd>نقلّم ونثبّت الأشجار الصغيرة.</dd></div><div><dt>الصيف</dt><dd>سقي مرتين في الأسبوع حسب جدول الجيران.</dd></div></dl>
+  </section>
+  <section class="help" id="help"><div class="wrap">
+    <h2>ثلاث طرق للمساعدة</h2>
+    <ul>
+      <li><h3>تعهّد شجرة</h3><p>أمام بيتك أو محلك. نحضر الشجرة والأدوات، وعليك السقي.</p><a href="mailto:hello@example.org?subject=أتعهد%20شجرة">أريد شجرة</a></li>
+      <li><h3>شارك في يوم غرس</h3><p>صباح كل سبت في موسم الغرس. العمل مناسب للعائلات.</p><a href="mailto:hello@example.org?subject=يوم%20غرس">سجّل اسمك</a></li>
+      <li><h3>أعطنا شتلات أو أدوات</h3><p>نحتاج إلى أشجار محلية ومجارف وخزانات ماء.</p><a href="mailto:hello@example.org?subject=شتلات%20وأدوات">راسلنا</a></li>
+    </ul>
+  </div></section>
+  <section class="wrap when"><h2>السبت القادم في حي الياسمين</h2><p>نلتقي أمام المكتبة عند التاسعة صباحًا. أحضر قفازات إن كانت عندك.</p><a class="button" href="mailto:hello@example.org?subject=سأحضر%20السبت">سأحضر</a></section>
+</main>
+<footer class="wrap">جمعية ظل الشجرة، اسم خيالي لقالب مفتوح المصدر.</footer>
+</body>
+</html>
