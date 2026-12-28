@@ -10,7 +10,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Lalezar&family=Markazi+Text:wght@400;600&display=swap" rel="stylesheet">
 <style>
 /* Change the colours and the two fonts here. */
-:root{--ground:#f7c948;--leaf:#1f5b3a;--ink:#17261c;--paper:#fffaf0;--title:"Lalezar",sans-serif;--text:"Markazi Text",serif}
+:root{--ground:#e2e0da;--leaf:#6b3fd4;--ink:#14150f;--paper:#f4f2ec;--title:"Lalezar",sans-serif;--text:"Markazi Text",serif}
 *{box-sizing:border-box}html{scroll-behavior:smooth;font-synthesis:none}
 body{margin:0;background:var(--paper);color:var(--ink);font:400 1.45rem/1.6 var(--text)}
 a{color:inherit}svg{display:block}h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--title);font-weight:400;line-height:1.2;text-wrap:balance}p{text-wrap:pretty}
@@ -25,7 +25,7 @@ a{color:inherit}svg{display:block}h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(-
 .trees{position:absolute;inset-inline:0;bottom:0;width:100%;height:clamp(230px,44vw,560px)}
 .season{display:grid;grid-template-columns:1.2fr 1fr;gap:clamp(28px,6vw,84px);padding-block:clamp(56px,9vw,110px);align-items:start}.season h2,.help h2{font-size:clamp(2.2rem,5vw,3.6rem);color:var(--leaf)}.season p{margin-top:14px}
 dl{margin:0;display:grid;gap:22px}dt{font-family:var(--title);font-size:1.6rem}dd{margin:0}
-.help{background:var(--leaf);color:var(--paper);padding-block:clamp(56px,8vw,100px)}.help h2{color:var(--ground)}
+.help{background:var(--ink);color:var(--paper);padding-block:clamp(56px,8vw,100px)}.help h2{color:var(--ground)}
 .help ul{list-style:none;margin:30px 0 0;padding:0}.help li{display:flex;flex-wrap:wrap;gap:4px 24px;align-items:baseline;padding-block:18px;border-top:2px solid #ffffff2e}.help h3{font-size:1.75rem;flex:1 1 240px}.help p{flex:2 1 340px}.help li a{font-weight:600;text-underline-offset:6px;padding-block:6px}
 .when{padding-block:clamp(56px,8vw,100px);text-align:center}.when h2{font-size:clamp(2rem,5.4vw,4rem);color:var(--leaf)}.when p{max-width:40ch;margin:14px auto 26px}
 footer{padding-block:20px 30px;text-align:center;font-size:1.2rem}
@@ -44,11 +44,11 @@ footer{padding-block:20px 30px;text-align:center;font-size:1.2rem}
   </section>
   <!-- Flat street drawing: houses, trees, ground. -->
   <svg class="trees" viewBox="0 0 1200 460" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
-    <g fill="#e9a92f"><path d="M0 250h170v210H0zM200 180h150v280H200zM380 270h210v190H380zM640 210h140v250H640zM820 280h190v180H820zM1040 190h160v270h-160z"/></g>
-    <g fill="#f7c948"><path d="M40 300h34v48H40zM105 300h34v48h-34zM232 230h32v52h-32zM292 230h32v52h-32zM232 320h32v52h-32zM292 320h32v52h-32zM430 320h36v46h-36zM510 320h36v46h-36zM672 260h30v50h-30zM722 260h30v50h-30zM870 325h36v44h-36zM940 325h36v44h-36zM1080 240h32v50h-32zM1135 240h32v50h-32z"/></g>
-    <g fill="#17261c"><path d="M178 330h12v110h-12zM604 300h16v140h-16zM796 340h11v100h-11zM1020 310h14v130h-14zM364 370h8v70h-8z"/></g>
-    <g fill="#1f5b3a"><circle cx="184" cy="300" r="62"/><circle cx="150" cy="332" r="38"/><circle cx="612" cy="240" r="84"/><circle cx="560" cy="286" r="50"/><circle cx="668" cy="284" r="46"/><circle cx="801" cy="318" r="48"/><circle cx="1027" cy="278" r="70"/><circle cx="1076" cy="316" r="40"/><circle cx="368" cy="352" r="32"/></g>
-    <path d="M0 432h1200v28H0z" fill="#fffaf0"/>
+    <g fill="#b9b4ab"><path d="M0 250h170v210H0zM200 180h150v280H200zM380 270h210v190H380zM640 210h140v250H640zM820 280h190v180H820zM1040 190h160v270h-160z"/></g>
+    <g fill="#f4f2ec"><path d="M40 300h34v48H40zM105 300h34v48h-34zM232 230h32v52h-32zM292 230h32v52h-32zM232 320h32v52h-32zM292 320h32v52h-32zM430 320h36v46h-36zM510 320h36v46h-36zM672 260h30v50h-30zM722 260h30v50h-30zM870 325h36v44h-36zM940 325h36v44h-36zM1080 240h32v50h-32zM1135 240h32v50h-32z"/></g>
+    <g fill="#14150f"><path d="M178 330h12v110h-12zM604 300h16v140h-16zM796 340h11v100h-11zM1020 310h14v130h-14zM364 370h8v70h-8z"/></g>
+    <g fill="#6b3fd4"><circle cx="184" cy="300" r="62"/><circle cx="150" cy="332" r="38"/><circle cx="612" cy="240" r="84"/><circle cx="560" cy="286" r="50"/><circle cx="668" cy="284" r="46"/><circle cx="801" cy="318" r="48"/><circle cx="1027" cy="278" r="70"/><circle cx="1076" cy="316" r="40"/><circle cx="368" cy="352" r="32"/></g>
+    <path d="M0 432h1200v28H0z" fill="#f4f2ec"/>
   </svg>
 </div>
 <main>
