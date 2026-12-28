@@ -1,0 +1,11 @@
+{
+  "name": "rtl-landing-kit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Three Arabic landing pages, designed from right to left from the start",
+  "type": "module",
+  "scripts": { "test": "node --test tests/*.test.mjs" },
+  "repository": "github:mustashar-dz/rtl-landing-kit",
+  "author": "Mustashar (https://mustashar.org)",
+  "license": "MIT"
+}
