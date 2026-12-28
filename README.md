@@ -4,7 +4,7 @@
 
 Three Arabic landing pages, designed from right to left from the start. Not a mirrored English template.
 
-![A civil engineering office, a tree planting association and a bicycle workshop](preview.png)
+![Three Arabic landing pages scrolling one after the other](preview.webp)
 
 **[Open the three pages](https://mustashar-dz.github.io/rtl-landing-kit/)**
 
